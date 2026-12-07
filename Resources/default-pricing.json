@@ -1,13 +1,5 @@
 [
   {
-    "modelPrefix": "gemini-2.5-computer-use-preview-10-2025",
-    "inputPerMillionUSD": 1.25,
-    "outputPerMillionUSD": 10.0,
-    "cacheReadPerMillionUSD": 1.25,
-    "cacheWritePerMillionUSD": 1.25,
-    "defaultContextWindow": 128000
-  },
-  {
     "modelPrefix": "llama-4-maverick-17b-128e-instruct-maas",
     "inputPerMillionUSD": 0.35,
     "outputPerMillionUSD": 1.15,
@@ -21,14 +13,6 @@
     "outputPerMillionUSD": 1.5,
     "cacheReadPerMillionUSD": 0.5,
     "cacheWritePerMillionUSD": 0.5,
-    "defaultContextWindow": 262144
-  },
-  {
-    "modelPrefix": "doubao-seed-2-0-code-preview-260215",
-    "inputPerMillionUSD": 0.47499,
-    "outputPerMillionUSD": 2.37494,
-    "cacheReadPerMillionUSD": 0.095,
-    "cacheWritePerMillionUSD": 0.47499,
     "defaultContextWindow": 262144
   },
   {
@@ -46,22 +30,6 @@
     "cacheReadPerMillionUSD": 0.2,
     "cacheWritePerMillionUSD": 2.0,
     "defaultContextWindow": 1048576
-  },
-  {
-    "modelPrefix": "qwen3-235b-a22b-instruct-2507-maas",
-    "inputPerMillionUSD": 0.22,
-    "outputPerMillionUSD": 0.88,
-    "cacheReadPerMillionUSD": 0.22,
-    "cacheWritePerMillionUSD": 0.22,
-    "defaultContextWindow": 262144
-  },
-  {
-    "modelPrefix": "qwen3-livetranslate-flash-realtime",
-    "inputPerMillionUSD": 10.0,
-    "outputPerMillionUSD": 10.0,
-    "cacheReadPerMillionUSD": 10.0,
-    "cacheWritePerMillionUSD": 10.0,
-    "defaultContextWindow": 53248
   },
   {
     "modelPrefix": "deep-research-max-preview-04-2026",
@@ -88,14 +56,6 @@
     "defaultContextWindow": 128000
   },
   {
-    "modelPrefix": "au.anthropic.claude-opus-4-6-v1",
-    "inputPerMillionUSD": 5.5,
-    "outputPerMillionUSD": 27.5,
-    "cacheReadPerMillionUSD": 0.55,
-    "cacheWritePerMillionUSD": 6.875,
-    "defaultContextWindow": 1000000
-  },
-  {
     "modelPrefix": "mistral.ministral-3-3b-instruct",
     "inputPerMillionUSD": 0.1,
     "outputPerMillionUSD": 0.1,
@@ -112,28 +72,12 @@
     "defaultContextWindow": 128000
   },
   {
-    "modelPrefix": "au.anthropic.claude-sonnet-4-6",
-    "inputPerMillionUSD": 3.3,
-    "outputPerMillionUSD": 16.5,
-    "cacheReadPerMillionUSD": 0.33,
-    "cacheWritePerMillionUSD": 4.125,
-    "defaultContextWindow": 1000000
-  },
-  {
-    "modelPrefix": "au.anthropic.claude-sonnet-5-5",
-    "inputPerMillionUSD": 2.2,
-    "outputPerMillionUSD": 11.0,
-    "cacheReadPerMillionUSD": 0.11,
-    "cacheWritePerMillionUSD": 2.75,
-    "defaultContextWindow": 1000000
-  },
-  {
-    "modelPrefix": "jp.anthropic.claude-sonnet-4-6",
-    "inputPerMillionUSD": 3.3,
-    "outputPerMillionUSD": 16.5,
-    "cacheReadPerMillionUSD": 0.33,
-    "cacheWritePerMillionUSD": 4.125,
-    "defaultContextWindow": 1000000
+    "modelPrefix": "doubao-seed-translation-250915",
+    "inputPerMillionUSD": 0.17989,
+    "outputPerMillionUSD": 0.53966,
+    "cacheReadPerMillionUSD": 0.17989,
+    "cacheWritePerMillionUSD": 0.17989,
+    "defaultContextWindow": 4000
   },
   {
     "modelPrefix": "mistral.voxtral-small-24b-2507",
@@ -144,43 +88,11 @@
     "defaultContextWindow": 32768
   },
   {
-    "modelPrefix": "qwen3-coder-480b-a35b-instruct",
-    "inputPerMillionUSD": 1.5,
-    "outputPerMillionUSD": 7.5,
-    "cacheReadPerMillionUSD": 1.5,
-    "cacheWritePerMillionUSD": 1.5,
-    "defaultContextWindow": 262144
-  },
-  {
-    "modelPrefix": "au.anthropic.claude-haiku-5-5",
-    "inputPerMillionUSD": 0.11,
-    "outputPerMillionUSD": 0.55,
-    "cacheReadPerMillionUSD": 0.011,
-    "cacheWritePerMillionUSD": 0.1375,
-    "defaultContextWindow": 1000000
-  },
-  {
     "modelPrefix": "deep-research-preview-04-2026",
     "inputPerMillionUSD": 2.0,
     "outputPerMillionUSD": 12.0,
     "cacheReadPerMillionUSD": 0.2,
     "cacheWritePerMillionUSD": 2.0,
-    "defaultContextWindow": 1048576
-  },
-  {
-    "modelPrefix": "doubao-seed-1-6-vision-250815",
-    "inputPerMillionUSD": 0.11875,
-    "outputPerMillionUSD": 1.18747,
-    "cacheReadPerMillionUSD": 0.02375,
-    "cacheWritePerMillionUSD": 0.11875,
-    "defaultContextWindow": 256000
-  },
-  {
-    "modelPrefix": "gemini-3.1-flash-lite-preview",
-    "inputPerMillionUSD": 0.25,
-    "outputPerMillionUSD": 1.5,
-    "cacheReadPerMillionUSD": 0.025,
-    "cacheWritePerMillionUSD": 0.25,
     "defaultContextWindow": 1048576
   },
   {
@@ -192,14 +104,6 @@
     "defaultContextWindow": 131072
   },
   {
-    "modelPrefix": "jp.anthropic.claude-haiku-5-5",
-    "inputPerMillionUSD": 0.11,
-    "outputPerMillionUSD": 0.55,
-    "cacheReadPerMillionUSD": 0.011,
-    "cacheWritePerMillionUSD": 0.1375,
-    "defaultContextWindow": 1000000
-  },
-  {
     "modelPrefix": "openai.gpt-oss-safeguard-120b",
     "inputPerMillionUSD": 0.15,
     "outputPerMillionUSD": 0.6,
@@ -208,52 +112,12 @@
     "defaultContextWindow": 128000
   },
   {
-    "modelPrefix": "au.anthropic.claude-opus-4-7",
-    "inputPerMillionUSD": 5.5,
-    "outputPerMillionUSD": 27.5,
-    "cacheReadPerMillionUSD": 0.55,
-    "cacheWritePerMillionUSD": 6.875,
-    "defaultContextWindow": 1000000
-  },
-  {
-    "modelPrefix": "au.anthropic.claude-opus-4-8",
-    "inputPerMillionUSD": 5.5,
-    "outputPerMillionUSD": 27.5,
-    "cacheReadPerMillionUSD": 0.55,
-    "cacheWritePerMillionUSD": 6.875,
-    "defaultContextWindow": 1000000
-  },
-  {
-    "modelPrefix": "au.anthropic.claude-opus-5-5",
-    "inputPerMillionUSD": 4.4,
-    "outputPerMillionUSD": 22.0,
-    "cacheReadPerMillionUSD": 0.22,
-    "cacheWritePerMillionUSD": 5.5,
-    "defaultContextWindow": 1000000
-  },
-  {
-    "modelPrefix": "au.anthropic.claude-sonnet-5",
-    "inputPerMillionUSD": 2.2,
-    "outputPerMillionUSD": 11.0,
-    "cacheReadPerMillionUSD": 0.22,
-    "cacheWritePerMillionUSD": 2.75,
-    "defaultContextWindow": 1000000
-  },
-  {
     "modelPrefix": "deepseek-v4-flash-vision-exp",
     "inputPerMillionUSD": 0.15,
     "outputPerMillionUSD": 0.6,
     "cacheReadPerMillionUSD": 0.003,
     "cacheWritePerMillionUSD": 0.15,
     "defaultContextWindow": 1048576
-  },
-  {
-    "modelPrefix": "doubao-seed-1-6-flash-250828",
-    "inputPerMillionUSD": 0.02227,
-    "outputPerMillionUSD": 0.22265,
-    "cacheReadPerMillionUSD": 0.00445,
-    "cacheWritePerMillionUSD": 0.02227,
-    "defaultContextWindow": 256000
   },
   {
     "modelPrefix": "doubao-seed-2-1-turbo-260628",
@@ -269,7 +133,7 @@
     "outputPerMillionUSD": 0.29687,
     "cacheReadPerMillionUSD": 0.02375,
     "cacheWritePerMillionUSD": 0.11875,
-    "defaultContextWindow": 256000
+    "defaultContextWindow": 128000
   },
   {
     "modelPrefix": "gemini-2.5-flash-preview-tts",
@@ -293,46 +157,6 @@
     "outputPerMillionUSD": 2.5,
     "cacheReadPerMillionUSD": 0.2,
     "cacheWritePerMillionUSD": 1.25,
-    "defaultContextWindow": 1000000
-  },
-  {
-    "modelPrefix": "in.anthropic.claude-sonnet-5",
-    "inputPerMillionUSD": 2.2,
-    "outputPerMillionUSD": 11.0,
-    "cacheReadPerMillionUSD": 0.22,
-    "cacheWritePerMillionUSD": 2.75,
-    "defaultContextWindow": 1000000
-  },
-  {
-    "modelPrefix": "jp.anthropic.claude-opus-4-7",
-    "inputPerMillionUSD": 5.5,
-    "outputPerMillionUSD": 27.5,
-    "cacheReadPerMillionUSD": 0.55,
-    "cacheWritePerMillionUSD": 6.875,
-    "defaultContextWindow": 1000000
-  },
-  {
-    "modelPrefix": "jp.anthropic.claude-opus-4-8",
-    "inputPerMillionUSD": 5.5,
-    "outputPerMillionUSD": 27.5,
-    "cacheReadPerMillionUSD": 0.55,
-    "cacheWritePerMillionUSD": 6.875,
-    "defaultContextWindow": 1000000
-  },
-  {
-    "modelPrefix": "jp.anthropic.claude-opus-5-5",
-    "inputPerMillionUSD": 4.4,
-    "outputPerMillionUSD": 22.0,
-    "cacheReadPerMillionUSD": 0.22,
-    "cacheWritePerMillionUSD": 5.5,
-    "defaultContextWindow": 1000000
-  },
-  {
-    "modelPrefix": "jp.anthropic.claude-sonnet-5",
-    "inputPerMillionUSD": 2.2,
-    "outputPerMillionUSD": 11.0,
-    "cacheReadPerMillionUSD": 0.22,
-    "cacheWritePerMillionUSD": 2.75,
     "defaultContextWindow": 1000000
   },
   {
@@ -368,14 +192,6 @@
     "defaultContextWindow": 128000
   },
   {
-    "modelPrefix": "qwen3-coder-30b-a3b-instruct",
-    "inputPerMillionUSD": 0.45,
-    "outputPerMillionUSD": 2.25,
-    "cacheReadPerMillionUSD": 0.45,
-    "cacheWritePerMillionUSD": 0.45,
-    "defaultContextWindow": 262144
-  },
-  {
     "modelPrefix": "command-a-reasoning-08-2025",
     "inputPerMillionUSD": 2.5,
     "outputPerMillionUSD": 10.0,
@@ -408,6 +224,14 @@
     "defaultContextWindow": 256000
   },
   {
+    "modelPrefix": "doubao-seed-2-1-lite-260915",
+    "inputPerMillionUSD": 0.11977,
+    "outputPerMillionUSD": 0.40423,
+    "cacheReadPerMillionUSD": 0.02395,
+    "cacheWritePerMillionUSD": 0.11977,
+    "defaultContextWindow": 1024000
+  },
+  {
     "modelPrefix": "gemini-3.1-flash-lite-image",
     "inputPerMillionUSD": 0.25,
     "outputPerMillionUSD": 1.5,
@@ -424,84 +248,12 @@
     "defaultContextWindow": 1048576
   },
   {
-    "modelPrefix": "global.openai.gpt-5.6-terra",
-    "inputPerMillionUSD": 2.0,
-    "outputPerMillionUSD": 12.0,
-    "cacheReadPerMillionUSD": 0.2,
-    "cacheWritePerMillionUSD": 2.5,
-    "defaultContextWindow": 1050000
-  },
-  {
-    "modelPrefix": "global.openai.gpt-6.1-terra",
-    "inputPerMillionUSD": 1.0,
-    "outputPerMillionUSD": 5.0,
-    "cacheReadPerMillionUSD": 0.05,
-    "cacheWritePerMillionUSD": 1.25,
-    "defaultContextWindow": 1050000
-  },
-  {
-    "modelPrefix": "global.openai.gpt-6.2-astra",
-    "inputPerMillionUSD": 8.0,
-    "outputPerMillionUSD": 40.0,
-    "cacheReadPerMillionUSD": 0.4,
-    "cacheWritePerMillionUSD": 10.0,
-    "defaultContextWindow": 1050000
-  },
-  {
-    "modelPrefix": "grok-4.1-fast-non-reasoning",
-    "inputPerMillionUSD": 0.2,
-    "outputPerMillionUSD": 0.5,
-    "cacheReadPerMillionUSD": 0.05,
-    "cacheWritePerMillionUSD": 0.2,
-    "defaultContextWindow": 128000
-  },
-  {
-    "modelPrefix": "llama-3.3-70b-instruct-maas",
-    "inputPerMillionUSD": 0.72,
-    "outputPerMillionUSD": 0.72,
-    "cacheReadPerMillionUSD": 0.72,
-    "cacheWritePerMillionUSD": 0.72,
-    "defaultContextWindow": 128000
-  },
-  {
     "modelPrefix": "nvidia.nemotron-nano-12b-v2",
     "inputPerMillionUSD": 0.2,
     "outputPerMillionUSD": 0.6,
     "cacheReadPerMillionUSD": 0.2,
     "cacheWritePerMillionUSD": 0.2,
     "defaultContextWindow": 131072
-  },
-  {
-    "modelPrefix": "qwen3-next-80b-a3b-instruct",
-    "inputPerMillionUSD": 0.5,
-    "outputPerMillionUSD": 2.0,
-    "cacheReadPerMillionUSD": 0.5,
-    "cacheWritePerMillionUSD": 0.5,
-    "defaultContextWindow": 131072
-  },
-  {
-    "modelPrefix": "qwen3-next-80b-a3b-thinking",
-    "inputPerMillionUSD": 0.5,
-    "outputPerMillionUSD": 6.0,
-    "cacheReadPerMillionUSD": 0.5,
-    "cacheWritePerMillionUSD": 0.5,
-    "defaultContextWindow": 131072
-  },
-  {
-    "modelPrefix": "au.anthropic.claude-opus-5",
-    "inputPerMillionUSD": 5.5,
-    "outputPerMillionUSD": 27.5,
-    "cacheReadPerMillionUSD": 0.55,
-    "cacheWritePerMillionUSD": 6.875,
-    "defaultContextWindow": 1000000
-  },
-  {
-    "modelPrefix": "claude-sonnet-4-5-20250929",
-    "inputPerMillionUSD": 3.0,
-    "outputPerMillionUSD": 15.0,
-    "cacheReadPerMillionUSD": 0.3,
-    "cacheWritePerMillionUSD": 3.75,
-    "defaultContextWindow": 200000
   },
   {
     "modelPrefix": "command-r7b-arabic-02-2025",
@@ -525,6 +277,14 @@
     "outputPerMillionUSD": 4.45301,
     "cacheReadPerMillionUSD": 0.17812,
     "cacheWritePerMillionUSD": 0.8906,
+    "defaultContextWindow": 256000
+  },
+  {
+    "modelPrefix": "doubao-seed-2-1-pro-260915",
+    "inputPerMillionUSD": 0.8983,
+    "outputPerMillionUSD": 4.49149,
+    "cacheReadPerMillionUSD": 0.17966,
+    "cacheWritePerMillionUSD": 0.8983,
     "defaultContextWindow": 1024000
   },
   {
@@ -536,35 +296,11 @@
     "defaultContextWindow": 8192
   },
   {
-    "modelPrefix": "global.openai.gpt-5.6-luna",
-    "inputPerMillionUSD": 0.2,
-    "outputPerMillionUSD": 1.2,
-    "cacheReadPerMillionUSD": 0.02,
-    "cacheWritePerMillionUSD": 0.25,
-    "defaultContextWindow": 1050000
-  },
-  {
     "modelPrefix": "grok-4.20-multi-agent-0309",
     "inputPerMillionUSD": 1.25,
     "outputPerMillionUSD": 2.5,
     "cacheReadPerMillionUSD": 0.2,
     "cacheWritePerMillionUSD": 1.25,
-    "defaultContextWindow": 1000000
-  },
-  {
-    "modelPrefix": "in.anthropic.claude-opus-5",
-    "inputPerMillionUSD": 5.5,
-    "outputPerMillionUSD": 27.5,
-    "cacheReadPerMillionUSD": 0.55,
-    "cacheWritePerMillionUSD": 6.875,
-    "defaultContextWindow": 1000000
-  },
-  {
-    "modelPrefix": "jp.anthropic.claude-opus-5",
-    "inputPerMillionUSD": 5.5,
-    "outputPerMillionUSD": 27.5,
-    "cacheReadPerMillionUSD": 0.55,
-    "cacheWritePerMillionUSD": 6.875,
     "defaultContextWindow": 1000000
   },
   {
@@ -608,14 +344,6 @@
     "defaultContextWindow": 200000
   },
   {
-    "modelPrefix": "gemini-omni-flash-preview",
-    "inputPerMillionUSD": 1.5,
-    "outputPerMillionUSD": 17.5,
-    "cacheReadPerMillionUSD": 1.5,
-    "cacheWritePerMillionUSD": 1.5,
-    "defaultContextWindow": 131072
-  },
-  {
     "modelPrefix": "global.moonshotai.kimi-k3",
     "inputPerMillionUSD": 3.0,
     "outputPerMillionUSD": 15.0,
@@ -624,44 +352,12 @@
     "defaultContextWindow": 1048576
   },
   {
-    "modelPrefix": "global.openai.gpt-5.6-sol",
-    "inputPerMillionUSD": 4.0,
-    "outputPerMillionUSD": 20.0,
-    "cacheReadPerMillionUSD": 0.4,
-    "cacheWritePerMillionUSD": 5.0,
-    "defaultContextWindow": 1050000
-  },
-  {
-    "modelPrefix": "global.openai.gpt-6-astra",
-    "inputPerMillionUSD": 10.0,
-    "outputPerMillionUSD": 50.0,
-    "cacheReadPerMillionUSD": 1.0,
-    "cacheWritePerMillionUSD": 12.5,
-    "defaultContextWindow": 1050000
-  },
-  {
-    "modelPrefix": "global.openai.gpt-6.1-sol",
-    "inputPerMillionUSD": 2.0,
-    "outputPerMillionUSD": 10.0,
-    "cacheReadPerMillionUSD": 0.1,
-    "cacheWritePerMillionUSD": 2.5,
-    "defaultContextWindow": 1050000
-  },
-  {
-    "modelPrefix": "global.openai.gpt-6.2-sol",
-    "inputPerMillionUSD": 2.0,
-    "outputPerMillionUSD": 10.0,
-    "cacheReadPerMillionUSD": 0.1,
-    "cacheWritePerMillionUSD": 2.5,
-    "defaultContextWindow": 1050000
-  },
-  {
-    "modelPrefix": "moonshot-kimi-k2-instruct",
-    "inputPerMillionUSD": 0.574,
-    "outputPerMillionUSD": 2.294,
-    "cacheReadPerMillionUSD": 0.574,
-    "cacheWritePerMillionUSD": 0.574,
-    "defaultContextWindow": 131072
+    "modelPrefix": "macaron-v1.1-coding-venti",
+    "inputPerMillionUSD": 1.19,
+    "outputPerMillionUSD": 3.74,
+    "cacheReadPerMillionUSD": 0.22,
+    "cacheWritePerMillionUSD": 0.22,
+    "defaultContextWindow": 1048576
   },
   {
     "modelPrefix": "moonshot.kimi-k2-thinking",
@@ -670,14 +366,6 @@
     "cacheReadPerMillionUSD": 0.6,
     "cacheWritePerMillionUSD": 0.6,
     "defaultContextWindow": 262144
-  },
-  {
-    "modelPrefix": "qwen3-omni-flash-realtime",
-    "inputPerMillionUSD": 0.52,
-    "outputPerMillionUSD": 1.99,
-    "cacheReadPerMillionUSD": 0.52,
-    "cacheWritePerMillionUSD": 0.52,
-    "defaultContextWindow": 65536
   },
   {
     "modelPrefix": "claude-opus-4-5-20251101",
@@ -712,19 +400,19 @@
     "defaultContextWindow": 1048576
   },
   {
-    "modelPrefix": "global.openai.gpt-6-luna",
-    "inputPerMillionUSD": 0.1,
-    "outputPerMillionUSD": 0.5,
-    "cacheReadPerMillionUSD": 0.01,
-    "cacheWritePerMillionUSD": 0.125,
+    "modelPrefix": "gpt-6.2-astra-healthcare",
+    "inputPerMillionUSD": 8.0,
+    "outputPerMillionUSD": 40.0,
+    "cacheReadPerMillionUSD": 0.4,
+    "cacheWritePerMillionUSD": 10.0,
     "defaultContextWindow": 1050000
   },
   {
     "modelPrefix": "gpt-daybreak-blue-latest",
-    "inputPerMillionUSD": 4.0,
-    "outputPerMillionUSD": 20.0,
-    "cacheReadPerMillionUSD": 0.4,
-    "cacheWritePerMillionUSD": 5.0,
+    "inputPerMillionUSD": 5.0,
+    "outputPerMillionUSD": 30.0,
+    "cacheReadPerMillionUSD": 0.5,
+    "cacheWritePerMillionUSD": 6.25,
     "defaultContextWindow": 1050000
   },
   {
@@ -744,12 +432,20 @@
     "defaultContextWindow": 262144
   },
   {
-    "modelPrefix": "qwen-omni-turbo-realtime",
-    "inputPerMillionUSD": 0.27,
-    "outputPerMillionUSD": 1.07,
-    "cacheReadPerMillionUSD": 0.27,
-    "cacheWritePerMillionUSD": 0.27,
-    "defaultContextWindow": 32768
+    "modelPrefix": "mimo-v2.6-pro-ultraspeed",
+    "inputPerMillionUSD": 4.494387,
+    "outputPerMillionUSD": 8.988775,
+    "cacheReadPerMillionUSD": 0.037453,
+    "cacheWritePerMillionUSD": 4.494387,
+    "defaultContextWindow": 1048576
+  },
+  {
+    "modelPrefix": "writer.palmyra-vision-7b",
+    "inputPerMillionUSD": 0.15,
+    "outputPerMillionUSD": 0.6,
+    "cacheReadPerMillionUSD": 0.15,
+    "cacheWritePerMillionUSD": 0.15,
+    "defaultContextWindow": 4096
   },
   {
     "modelPrefix": "gemma-4-26b-a4b-it-maas",
@@ -760,28 +456,12 @@
     "defaultContextWindow": 262144
   },
   {
-    "modelPrefix": "global.openai.gpt-6-sol",
-    "inputPerMillionUSD": 2.0,
-    "outputPerMillionUSD": 10.0,
-    "cacheReadPerMillionUSD": 0.2,
-    "cacheWritePerMillionUSD": 2.5,
-    "defaultContextWindow": 1050000
-  },
-  {
     "modelPrefix": "gpt-daybreak-red-latest",
     "inputPerMillionUSD": 12.5,
     "outputPerMillionUSD": 75.0,
     "cacheReadPerMillionUSD": 1.25,
     "cacheWritePerMillionUSD": 15.625,
     "defaultContextWindow": 400000
-  },
-  {
-    "modelPrefix": "grok-4.1-fast-reasoning",
-    "inputPerMillionUSD": 0.2,
-    "outputPerMillionUSD": 0.5,
-    "cacheReadPerMillionUSD": 0.05,
-    "cacheWritePerMillionUSD": 0.2,
-    "defaultContextWindow": 128000
   },
   {
     "modelPrefix": "grok-4.20-non-reasoning",
@@ -792,12 +472,12 @@
     "defaultContextWindow": 2000000
   },
   {
-    "modelPrefix": "in.openai.gpt-5.6-terra",
-    "inputPerMillionUSD": 2.2,
-    "outputPerMillionUSD": 13.2,
+    "modelPrefix": "in.moonshotai.kimi-k3.1",
+    "inputPerMillionUSD": 4.4,
+    "outputPerMillionUSD": 22.0,
     "cacheReadPerMillionUSD": 0.22,
-    "cacheWritePerMillionUSD": 2.75,
-    "defaultContextWindow": 1050000
+    "cacheWritePerMillionUSD": 5.5,
+    "defaultContextWindow": 1048576
   },
   {
     "modelPrefix": "kimi-k3.1-pro-highspeed",
@@ -809,10 +489,10 @@
   },
   {
     "modelPrefix": "magistral-medium-latest",
-    "inputPerMillionUSD": 2.0,
-    "outputPerMillionUSD": 5.0,
-    "cacheReadPerMillionUSD": 2.0,
-    "cacheWritePerMillionUSD": 2.0,
+    "inputPerMillionUSD": 1.5,
+    "outputPerMillionUSD": 7.5,
+    "cacheReadPerMillionUSD": 0.15,
+    "cacheWritePerMillionUSD": 1.5,
     "defaultContextWindow": 262144
   },
   {
@@ -856,38 +536,6 @@
     "defaultContextWindow": 1048576
   },
   {
-    "modelPrefix": "us.openai.gpt-5.6-terra",
-    "inputPerMillionUSD": 2.2,
-    "outputPerMillionUSD": 13.2,
-    "cacheReadPerMillionUSD": 0.22,
-    "cacheWritePerMillionUSD": 2.75,
-    "defaultContextWindow": 1050000
-  },
-  {
-    "modelPrefix": "us.openai.gpt-6.1-terra",
-    "inputPerMillionUSD": 1.1,
-    "outputPerMillionUSD": 5.5,
-    "cacheReadPerMillionUSD": 0.055,
-    "cacheWritePerMillionUSD": 1.375,
-    "defaultContextWindow": 1050000
-  },
-  {
-    "modelPrefix": "us.openai.gpt-6.2-astra",
-    "inputPerMillionUSD": 8.8,
-    "outputPerMillionUSD": 44.0,
-    "cacheReadPerMillionUSD": 0.44,
-    "cacheWritePerMillionUSD": 11.0,
-    "defaultContextWindow": 1050000
-  },
-  {
-    "modelPrefix": "command-a-plus-05-2026",
-    "inputPerMillionUSD": 2.5,
-    "outputPerMillionUSD": 10.0,
-    "cacheReadPerMillionUSD": 2.5,
-    "cacheWritePerMillionUSD": 2.5,
-    "defaultContextWindow": 128000
-  },
-  {
     "modelPrefix": "command-r-plus-08-2024",
     "inputPerMillionUSD": 2.5,
     "outputPerMillionUSD": 10.0,
@@ -896,36 +544,12 @@
     "defaultContextWindow": 128000
   },
   {
-    "modelPrefix": "devstral-medium-latest",
-    "inputPerMillionUSD": 0.4,
-    "outputPerMillionUSD": 2.0,
-    "cacheReadPerMillionUSD": 0.4,
-    "cacheWritePerMillionUSD": 0.4,
-    "defaultContextWindow": 262144
-  },
-  {
-    "modelPrefix": "doubao-seed-1-6-251015",
-    "inputPerMillionUSD": 0.11875,
-    "outputPerMillionUSD": 1.18747,
-    "cacheReadPerMillionUSD": 0.02375,
-    "cacheWritePerMillionUSD": 0.11875,
-    "defaultContextWindow": 256000
-  },
-  {
-    "modelPrefix": "doubao-seed-1-8-251228",
-    "inputPerMillionUSD": 0.11875,
-    "outputPerMillionUSD": 1.18747,
-    "cacheReadPerMillionUSD": 0.02375,
-    "cacheWritePerMillionUSD": 0.11875,
-    "defaultContextWindow": 256000
-  },
-  {
     "modelPrefix": "gemini-2.5-flash-image",
     "inputPerMillionUSD": 0.3,
     "outputPerMillionUSD": 2.5,
-    "cacheReadPerMillionUSD": 0.075,
+    "cacheReadPerMillionUSD": 0.3,
     "cacheWritePerMillionUSD": 0.3,
-    "defaultContextWindow": 32768
+    "defaultContextWindow": 65536
   },
   {
     "modelPrefix": "gemini-3-flash-preview",
@@ -960,6 +584,14 @@
     "defaultContextWindow": 131072
   },
   {
+    "modelPrefix": "global.amazon.ergo-1.0",
+    "inputPerMillionUSD": 1.0,
+    "outputPerMillionUSD": 3.0,
+    "cacheReadPerMillionUSD": 0.03,
+    "cacheWritePerMillionUSD": 1.25,
+    "defaultContextWindow": 1048576
+  },
+  {
     "modelPrefix": "google.gemma-4-26b-a4b",
     "inputPerMillionUSD": 0.13,
     "outputPerMillionUSD": 0.4,
@@ -968,12 +600,36 @@
     "defaultContextWindow": 262144
   },
   {
-    "modelPrefix": "in.openai.gpt-5.6-luna",
-    "inputPerMillionUSD": 0.22,
-    "outputPerMillionUSD": 1.32,
-    "cacheReadPerMillionUSD": 0.022,
-    "cacheWritePerMillionUSD": 0.275,
+    "modelPrefix": "gpt-6-astra-healthcare",
+    "inputPerMillionUSD": 10.0,
+    "outputPerMillionUSD": 50.0,
+    "cacheReadPerMillionUSD": 1.0,
+    "cacheWritePerMillionUSD": 10.0,
     "defaultContextWindow": 1050000
+  },
+  {
+    "modelPrefix": "gpt-6.1-sol-healthcare",
+    "inputPerMillionUSD": 2.0,
+    "outputPerMillionUSD": 10.0,
+    "cacheReadPerMillionUSD": 0.1,
+    "cacheWritePerMillionUSD": 2.0,
+    "defaultContextWindow": 1050000
+  },
+  {
+    "modelPrefix": "gpt-6.2-sol-healthcare",
+    "inputPerMillionUSD": 2.0,
+    "outputPerMillionUSD": 10.0,
+    "cacheReadPerMillionUSD": 0.1,
+    "cacheWritePerMillionUSD": 2.5,
+    "defaultContextWindow": 1050000
+  },
+  {
+    "modelPrefix": "macaron-v1.1-venti-pro",
+    "inputPerMillionUSD": 2.0,
+    "outputPerMillionUSD": 10.0,
+    "cacheReadPerMillionUSD": 0.1,
+    "cacheWritePerMillionUSD": 0.1,
+    "defaultContextWindow": 1048576
   },
   {
     "modelPrefix": "minimax-m2.5-highspeed",
@@ -995,7 +651,7 @@
     "modelPrefix": "qwen-plus-character-ja",
     "inputPerMillionUSD": 0.5,
     "outputPerMillionUSD": 1.4,
-    "cacheReadPerMillionUSD": 0.5,
+    "cacheReadPerMillionUSD": 0.1,
     "cacheWritePerMillionUSD": 0.5,
     "defaultContextWindow": 8192
   },
@@ -1022,14 +678,6 @@
     "cacheReadPerMillionUSD": 0.1,
     "cacheWritePerMillionUSD": 0.1,
     "defaultContextWindow": 8192
-  },
-  {
-    "modelPrefix": "us.openai.gpt-5.6-luna",
-    "inputPerMillionUSD": 0.22,
-    "outputPerMillionUSD": 1.32,
-    "cacheReadPerMillionUSD": 0.022,
-    "cacheWritePerMillionUSD": 0.275,
-    "defaultContextWindow": 1050000
   },
   {
     "modelPrefix": "gemini-2.5-flash-lite",
@@ -1072,12 +720,12 @@
     "defaultContextWindow": 131072
   },
   {
-    "modelPrefix": "kimi-k2-thinking-maas",
-    "inputPerMillionUSD": 0.6,
-    "outputPerMillionUSD": 2.5,
-    "cacheReadPerMillionUSD": 0.06,
-    "cacheWritePerMillionUSD": 0.6,
-    "defaultContextWindow": 262144
+    "modelPrefix": "in.moonshotai.kimi-k3",
+    "inputPerMillionUSD": 3.3,
+    "outputPerMillionUSD": 16.5,
+    "cacheReadPerMillionUSD": 0.33,
+    "cacheWritePerMillionUSD": 4.125,
+    "defaultContextWindow": 1048576
   },
   {
     "modelPrefix": "mistral-medium-latest",
@@ -1104,52 +752,12 @@
     "defaultContextWindow": 1048576
   },
   {
-    "modelPrefix": "us.openai.gpt-5.6-sol",
-    "inputPerMillionUSD": 4.4,
-    "outputPerMillionUSD": 22.0,
-    "cacheReadPerMillionUSD": 0.44,
-    "cacheWritePerMillionUSD": 5.5,
-    "defaultContextWindow": 1050000
-  },
-  {
-    "modelPrefix": "us.openai.gpt-6-astra",
-    "inputPerMillionUSD": 11.0,
-    "outputPerMillionUSD": 55.0,
-    "cacheReadPerMillionUSD": 1.1,
-    "cacheWritePerMillionUSD": 13.75,
-    "defaultContextWindow": 1050000
-  },
-  {
-    "modelPrefix": "us.openai.gpt-6.1-sol",
-    "inputPerMillionUSD": 2.2,
-    "outputPerMillionUSD": 11.0,
-    "cacheReadPerMillionUSD": 0.11,
-    "cacheWritePerMillionUSD": 2.75,
-    "defaultContextWindow": 1050000
-  },
-  {
-    "modelPrefix": "us.openai.gpt-6.2-sol",
-    "inputPerMillionUSD": 2.2,
-    "outputPerMillionUSD": 11.0,
-    "cacheReadPerMillionUSD": 0.11,
-    "cacheWritePerMillionUSD": 2.75,
-    "defaultContextWindow": 1050000
-  },
-  {
     "modelPrefix": "c4ai-aya-expanse-32b",
     "inputPerMillionUSD": 0.5,
     "outputPerMillionUSD": 1.5,
     "cacheReadPerMillionUSD": 0.5,
     "cacheWritePerMillionUSD": 0.5,
     "defaultContextWindow": 128000
-  },
-  {
-    "modelPrefix": "chatgpt-image-latest",
-    "inputPerMillionUSD": 5.0,
-    "outputPerMillionUSD": 10.0,
-    "cacheReadPerMillionUSD": 1.25,
-    "cacheWritePerMillionUSD": 5.0,
-    "defaultContextWindow": 200000
   },
   {
     "modelPrefix": "doubao-seed-evolving",
@@ -1184,12 +792,28 @@
     "defaultContextWindow": 1000000
   },
   {
+    "modelPrefix": "glm-5.3-flashx-legal",
+    "inputPerMillionUSD": 0.29943,
+    "outputPerMillionUSD": 1.04801,
+    "cacheReadPerMillionUSD": 0.08534,
+    "cacheWritePerMillionUSD": 0.0,
+    "defaultContextWindow": 1000000
+  },
+  {
     "modelPrefix": "google.gemma-3-4b-it",
     "inputPerMillionUSD": 0.04,
     "outputPerMillionUSD": 0.08,
     "cacheReadPerMillionUSD": 0.04,
     "cacheWritePerMillionUSD": 0.04,
     "defaultContextWindow": 131072
+  },
+  {
+    "modelPrefix": "kimi-k3-1-pro-261024",
+    "inputPerMillionUSD": 1.94631,
+    "outputPerMillionUSD": 10.18071,
+    "cacheReadPerMillionUSD": 0.19463,
+    "cacheWritePerMillionUSD": 1.94631,
+    "defaultContextWindow": 1048576
   },
   {
     "modelPrefix": "minimax.minimax-m2.1",
@@ -1206,6 +830,14 @@
     "cacheReadPerMillionUSD": 0.3,
     "cacheWritePerMillionUSD": 0.3,
     "defaultContextWindow": 196608
+  },
+  {
+    "modelPrefix": "ministral-14b-latest",
+    "inputPerMillionUSD": 0.2,
+    "outputPerMillionUSD": 0.2,
+    "cacheReadPerMillionUSD": 0.02,
+    "cacheWritePerMillionUSD": 0.2,
+    "defaultContextWindow": 262144
   },
   {
     "modelPrefix": "mistral-large-latest",
@@ -1256,17 +888,25 @@
     "defaultContextWindow": 1050000
   },
   {
-    "modelPrefix": "us.openai.gpt-6-luna",
-    "inputPerMillionUSD": 0.11,
-    "outputPerMillionUSD": 0.55,
-    "cacheReadPerMillionUSD": 0.011,
-    "cacheWritePerMillionUSD": 0.1375,
-    "defaultContextWindow": 1050000
+    "modelPrefix": "qwen-flash-character",
+    "inputPerMillionUSD": 0.05,
+    "outputPerMillionUSD": 0.4,
+    "cacheReadPerMillionUSD": 0.01,
+    "cacheWritePerMillionUSD": 0.05,
+    "defaultContextWindow": 32768
+  },
+  {
+    "modelPrefix": "step-1o-turbo-vision",
+    "inputPerMillionUSD": 0.37429,
+    "outputPerMillionUSD": 1.1977,
+    "cacheReadPerMillionUSD": 0.074858,
+    "cacheWritePerMillionUSD": 0.37429,
+    "defaultContextWindow": 32768
   },
   {
     "modelPrefix": "voxtral-small-latest",
     "inputPerMillionUSD": 0.1,
-    "outputPerMillionUSD": 0.4,
+    "outputPerMillionUSD": 0.3,
     "cacheReadPerMillionUSD": 0.1,
     "cacheWritePerMillionUSD": 0.1,
     "defaultContextWindow": 32768
@@ -1288,6 +928,14 @@
     "defaultContextWindow": 1048576
   },
   {
+    "modelPrefix": "glm-4-32b-0414-128k",
+    "inputPerMillionUSD": 0.1,
+    "outputPerMillionUSD": 0.1,
+    "cacheReadPerMillionUSD": 0.1,
+    "cacheWritePerMillionUSD": 0.1,
+    "defaultContextWindow": 128000
+  },
+  {
     "modelPrefix": "global.xai.grok-4.6",
     "inputPerMillionUSD": 2.0,
     "outputPerMillionUSD": 6.0,
@@ -1301,15 +949,7 @@
     "outputPerMillionUSD": 6.0,
     "cacheReadPerMillionUSD": 0.5,
     "cacheWritePerMillionUSD": 2.0,
-    "defaultContextWindow": 500000
-  },
-  {
-    "modelPrefix": "gpt-5.3-codex-spark",
-    "inputPerMillionUSD": 1.75,
-    "outputPerMillionUSD": 14.0,
-    "cacheReadPerMillionUSD": 0.175,
-    "cacheWritePerMillionUSD": 1.75,
-    "defaultContextWindow": 128000
+    "defaultContextWindow": 524288
   },
   {
     "modelPrefix": "grok-4.20-reasoning",
@@ -1318,6 +958,14 @@
     "cacheReadPerMillionUSD": 0.2,
     "cacheWritePerMillionUSD": 1.25,
     "defaultContextWindow": 2000000
+  },
+  {
+    "modelPrefix": "kimi-k3.1-pro-prime",
+    "inputPerMillionUSD": 4.0,
+    "outputPerMillionUSD": 20.0,
+    "cacheReadPerMillionUSD": 0.2,
+    "cacheWritePerMillionUSD": 4.0,
+    "defaultContextWindow": 1048576
   },
   {
     "modelPrefix": "ministral-3b-latest",
@@ -1333,30 +981,6 @@
     "outputPerMillionUSD": 0.15,
     "cacheReadPerMillionUSD": 0.015,
     "cacheWritePerMillionUSD": 0.15,
-    "defaultContextWindow": 262144
-  },
-  {
-    "modelPrefix": "mistral-large-4-0-8",
-    "inputPerMillionUSD": 0.7,
-    "outputPerMillionUSD": 2.1,
-    "cacheReadPerMillionUSD": 0.07,
-    "cacheWritePerMillionUSD": 0.7,
-    "defaultContextWindow": 1048576
-  },
-  {
-    "modelPrefix": "mistral-medium-2505",
-    "inputPerMillionUSD": 0.4,
-    "outputPerMillionUSD": 2.0,
-    "cacheReadPerMillionUSD": 0.4,
-    "cacheWritePerMillionUSD": 0.4,
-    "defaultContextWindow": 131072
-  },
-  {
-    "modelPrefix": "mistral-medium-2508",
-    "inputPerMillionUSD": 0.4,
-    "outputPerMillionUSD": 2.0,
-    "cacheReadPerMillionUSD": 0.4,
-    "cacheWritePerMillionUSD": 0.4,
     "defaultContextWindow": 262144
   },
   {
@@ -1385,19 +1009,11 @@
   },
   {
     "modelPrefix": "qwen-plus-character",
-    "inputPerMillionUSD": 0.115,
-    "outputPerMillionUSD": 0.287,
-    "cacheReadPerMillionUSD": 0.115,
-    "cacheWritePerMillionUSD": 0.115,
-    "defaultContextWindow": 32768
-  },
-  {
-    "modelPrefix": "qwen3.6-max-preview",
-    "inputPerMillionUSD": 1.3,
-    "outputPerMillionUSD": 7.8,
-    "cacheReadPerMillionUSD": 0.13,
-    "cacheWritePerMillionUSD": 1.625,
-    "defaultContextWindow": 262144
+    "inputPerMillionUSD": 0.5,
+    "outputPerMillionUSD": 1.4,
+    "cacheReadPerMillionUSD": 0.1,
+    "cacheWritePerMillionUSD": 0.5,
+    "defaultContextWindow": 131072
   },
   {
     "modelPrefix": "sonar-deep-research",
@@ -1422,14 +1038,6 @@
     "cacheReadPerMillionUSD": 0.02092,
     "cacheWritePerMillionUSD": 0.10461,
     "defaultContextWindow": 256000
-  },
-  {
-    "modelPrefix": "us.openai.gpt-6-sol",
-    "inputPerMillionUSD": 2.2,
-    "outputPerMillionUSD": 11.0,
-    "cacheReadPerMillionUSD": 0.22,
-    "cacheWritePerMillionUSD": 2.75,
-    "defaultContextWindow": 1050000
   },
   {
     "modelPrefix": "anthropic.claude-opus-4-6-v1",
@@ -1488,11 +1096,19 @@
     "defaultContextWindow": 131072
   },
   {
+    "modelPrefix": "macaron-v1.1-venti",
+    "inputPerMillionUSD": 1.19,
+    "outputPerMillionUSD": 3.74,
+    "cacheReadPerMillionUSD": 0.22,
+    "cacheWritePerMillionUSD": 0.22,
+    "defaultContextWindow": 1048576
+  },
+  {
     "modelPrefix": "minimax-m3.1-flash",
-    "inputPerMillionUSD": 0.15,
-    "outputPerMillionUSD": 0.6,
-    "cacheReadPerMillionUSD": 0.015,
-    "cacheWritePerMillionUSD": 0.15,
+    "inputPerMillionUSD": 0.149813,
+    "outputPerMillionUSD": 0.599252,
+    "cacheReadPerMillionUSD": 0.014981,
+    "cacheWritePerMillionUSD": 0.149813,
     "defaultContextWindow": 1000000
   },
   {
@@ -1528,14 +1144,6 @@
     "defaultContextWindow": 128000
   },
   {
-    "modelPrefix": "mistral-small-2506",
-    "inputPerMillionUSD": 0.1,
-    "outputPerMillionUSD": 0.3,
-    "cacheReadPerMillionUSD": 0.1,
-    "cacheWritePerMillionUSD": 0.1,
-    "defaultContextWindow": 128000
-  },
-  {
     "modelPrefix": "mistral-small-2603",
     "inputPerMillionUSD": 0.15,
     "outputPerMillionUSD": 0.6,
@@ -1545,10 +1153,10 @@
   },
   {
     "modelPrefix": "openai.gpt-5.6-sol",
-    "inputPerMillionUSD": 4.4,
-    "outputPerMillionUSD": 22.0,
-    "cacheReadPerMillionUSD": 0.44,
-    "cacheWritePerMillionUSD": 5.5,
+    "inputPerMillionUSD": 5.5,
+    "outputPerMillionUSD": 33.0,
+    "cacheReadPerMillionUSD": 0.55,
+    "cacheWritePerMillionUSD": 6.875,
     "defaultContextWindow": 1050000
   },
   {
@@ -1592,12 +1200,12 @@
     "defaultContextWindow": 1000000
   },
   {
-    "modelPrefix": "qwen3-vl-235b-a22b",
-    "inputPerMillionUSD": 0.7,
-    "outputPerMillionUSD": 2.8,
-    "cacheReadPerMillionUSD": 0.7,
-    "cacheWritePerMillionUSD": 0.7,
-    "defaultContextWindow": 131072
+    "modelPrefix": "qwen3.5-omni-flash",
+    "inputPerMillionUSD": 0.4,
+    "outputPerMillionUSD": 2.2,
+    "cacheReadPerMillionUSD": 0.4,
+    "cacheWritePerMillionUSD": 0.4,
+    "defaultContextWindow": 262144
   },
   {
     "modelPrefix": "qwen3.8-omni-flash",
@@ -1608,20 +1216,28 @@
     "defaultContextWindow": 1000000
   },
   {
+    "modelPrefix": "stepaudio-2.5-chat",
+    "inputPerMillionUSD": 1.9463,
+    "outputPerMillionUSD": 4.7909,
+    "cacheReadPerMillionUSD": 0.44915,
+    "cacheWritePerMillionUSD": 1.9463,
+    "defaultContextWindow": 200000
+  },
+  {
+    "modelPrefix": "us.amazon.ergo-1.0",
+    "inputPerMillionUSD": 1.1,
+    "outputPerMillionUSD": 3.3,
+    "cacheReadPerMillionUSD": 0.033,
+    "cacheWritePerMillionUSD": 1.375,
+    "defaultContextWindow": 1048576
+  },
+  {
     "modelPrefix": "voxtral-small-2507",
     "inputPerMillionUSD": 0.1,
-    "outputPerMillionUSD": 0.4,
+    "outputPerMillionUSD": 0.3,
     "cacheReadPerMillionUSD": 0.1,
     "cacheWritePerMillionUSD": 0.1,
     "defaultContextWindow": 32768
-  },
-  {
-    "modelPrefix": "claude-sonnet-4-5",
-    "inputPerMillionUSD": 3.0,
-    "outputPerMillionUSD": 15.0,
-    "cacheReadPerMillionUSD": 0.3,
-    "cacheWritePerMillionUSD": 3.75,
-    "defaultContextWindow": 200000
   },
   {
     "modelPrefix": "claude-sonnet-4-6",
@@ -1680,14 +1296,6 @@
     "defaultContextWindow": 1048576
   },
   {
-    "modelPrefix": "gpt-4o-2024-05-13",
-    "inputPerMillionUSD": 5.0,
-    "outputPerMillionUSD": 15.0,
-    "cacheReadPerMillionUSD": 5.0,
-    "cacheWritePerMillionUSD": 5.0,
-    "defaultContextWindow": 128000
-  },
-  {
     "modelPrefix": "gpt-4o-2024-08-06",
     "inputPerMillionUSD": 2.5,
     "outputPerMillionUSD": 10.0,
@@ -1720,14 +1328,6 @@
     "defaultContextWindow": 262144
   },
   {
-    "modelPrefix": "open-mistral-nemo",
-    "inputPerMillionUSD": 0.15,
-    "outputPerMillionUSD": 0.15,
-    "cacheReadPerMillionUSD": 0.15,
-    "cacheWritePerMillionUSD": 0.15,
-    "defaultContextWindow": 128000
-  },
-  {
     "modelPrefix": "openai.gpt-6-luna",
     "inputPerMillionUSD": 0.11,
     "outputPerMillionUSD": 0.55,
@@ -1757,6 +1357,14 @@
     "outputPerMillionUSD": 3.6,
     "cacheReadPerMillionUSD": 0.6,
     "cacheWritePerMillionUSD": 0.6,
+    "defaultContextWindow": 262144
+  },
+  {
+    "modelPrefix": "qwen3.5-omni-plus",
+    "inputPerMillionUSD": 1.4,
+    "outputPerMillionUSD": 8.3,
+    "cacheReadPerMillionUSD": 1.4,
+    "cacheWritePerMillionUSD": 1.4,
     "defaultContextWindow": 262144
   },
   {
@@ -1856,22 +1464,6 @@
     "defaultContextWindow": 1048576
   },
   {
-    "modelPrefix": "gpt-realtime-2.1",
-    "inputPerMillionUSD": 4.0,
-    "outputPerMillionUSD": 24.0,
-    "cacheReadPerMillionUSD": 0.4,
-    "cacheWritePerMillionUSD": 4.0,
-    "defaultContextWindow": 128000
-  },
-  {
-    "modelPrefix": "kimi-k2-thinking",
-    "inputPerMillionUSD": 0.574,
-    "outputPerMillionUSD": 2.294,
-    "cacheReadPerMillionUSD": 0.574,
-    "cacheWritePerMillionUSD": 0.574,
-    "defaultContextWindow": 262144
-  },
-  {
     "modelPrefix": "mistral-medium-3",
     "inputPerMillionUSD": 0.4,
     "outputPerMillionUSD": 2.0,
@@ -1886,14 +1478,6 @@
     "cacheReadPerMillionUSD": 0.22,
     "cacheWritePerMillionUSD": 2.75,
     "defaultContextWindow": 1050000
-  },
-  {
-    "modelPrefix": "qwen3-coder-plus",
-    "inputPerMillionUSD": 1.0,
-    "outputPerMillionUSD": 5.0,
-    "cacheReadPerMillionUSD": 1.0,
-    "cacheWritePerMillionUSD": 1.0,
-    "defaultContextWindow": 1048576
   },
   {
     "modelPrefix": "qwen3-omni-flash",
@@ -1968,20 +1552,20 @@
     "defaultContextWindow": 1048576
   },
   {
-    "modelPrefix": "devstral-latest",
-    "inputPerMillionUSD": 0.4,
-    "outputPerMillionUSD": 2.0,
-    "cacheReadPerMillionUSD": 0.4,
-    "cacheWritePerMillionUSD": 0.4,
-    "defaultContextWindow": 262144
+    "modelPrefix": "gemini-4-carbon",
+    "inputPerMillionUSD": 4.0,
+    "outputPerMillionUSD": 20.0,
+    "cacheReadPerMillionUSD": 0.2,
+    "cacheWritePerMillionUSD": 4.0,
+    "defaultContextWindow": 1048576
   },
   {
-    "modelPrefix": "gemini-4-carbon",
-    "inputPerMillionUSD": 2.0,
-    "outputPerMillionUSD": 10.0,
-    "cacheReadPerMillionUSD": 0.1,
-    "cacheWritePerMillionUSD": 2.0,
-    "defaultContextWindow": 1048576
+    "modelPrefix": "macaron-v1-tall",
+    "inputPerMillionUSD": 0.45,
+    "outputPerMillionUSD": 2.6,
+    "cacheReadPerMillionUSD": 0.08,
+    "cacheWritePerMillionUSD": 0.08,
+    "defaultContextWindow": 262144
   },
   {
     "modelPrefix": "mistral-large-4",
@@ -1998,38 +1582,6 @@
     "cacheReadPerMillionUSD": 0.2,
     "cacheWritePerMillionUSD": 4.0,
     "defaultContextWindow": 1048576
-  },
-  {
-    "modelPrefix": "qwen-math-turbo",
-    "inputPerMillionUSD": 0.287,
-    "outputPerMillionUSD": 0.861,
-    "cacheReadPerMillionUSD": 0.287,
-    "cacheWritePerMillionUSD": 0.287,
-    "defaultContextWindow": 4096
-  },
-  {
-    "modelPrefix": "qwen-omni-turbo",
-    "inputPerMillionUSD": 0.07,
-    "outputPerMillionUSD": 0.27,
-    "cacheReadPerMillionUSD": 0.07,
-    "cacheWritePerMillionUSD": 0.07,
-    "defaultContextWindow": 32768
-  },
-  {
-    "modelPrefix": "qwen2-5-omni-7b",
-    "inputPerMillionUSD": 0.1,
-    "outputPerMillionUSD": 0.4,
-    "cacheReadPerMillionUSD": 0.1,
-    "cacheWritePerMillionUSD": 0.1,
-    "defaultContextWindow": 32768
-  },
-  {
-    "modelPrefix": "qwen3-235b-a22b",
-    "inputPerMillionUSD": 0.7,
-    "outputPerMillionUSD": 2.8,
-    "cacheReadPerMillionUSD": 0.7,
-    "cacheWritePerMillionUSD": 0.7,
-    "defaultContextWindow": 131072
   },
   {
     "modelPrefix": "qwen3.5-35b-a3b",
@@ -2061,7 +1613,7 @@
     "outputPerMillionUSD": 6.6,
     "cacheReadPerMillionUSD": 0.55,
     "cacheWritePerMillionUSD": 2.2,
-    "defaultContextWindow": 500000
+    "defaultContextWindow": 524288
   },
   {
     "modelPrefix": "claude-fable-5",
@@ -2089,18 +1641,18 @@
   },
   {
     "modelPrefix": "gemini-2.5-pro",
-    "inputPerMillionUSD": 1.25,
-    "outputPerMillionUSD": 10.0,
-    "cacheReadPerMillionUSD": 0.125,
-    "cacheWritePerMillionUSD": 1.25,
+    "inputPerMillionUSD": 0.75,
+    "outputPerMillionUSD": 3.75,
+    "cacheReadPerMillionUSD": 0.075,
+    "cacheWritePerMillionUSD": 0.75,
     "defaultContextWindow": 1048576
   },
   {
     "modelPrefix": "gemini-4-argon",
-    "inputPerMillionUSD": 2.0,
-    "outputPerMillionUSD": 10.0,
-    "cacheReadPerMillionUSD": 0.1,
-    "cacheWritePerMillionUSD": 2.0,
+    "inputPerMillionUSD": 4.0,
+    "outputPerMillionUSD": 20.0,
+    "cacheReadPerMillionUSD": 0.2,
+    "cacheWritePerMillionUSD": 4.0,
     "defaultContextWindow": 1048576
   },
   {
@@ -2109,7 +1661,7 @@
     "outputPerMillionUSD": 0.44819,
     "cacheReadPerMillionUSD": 0.01494,
     "cacheWritePerMillionUSD": 0.0,
-    "defaultContextWindow": 200000
+    "defaultContextWindow": 202752
   },
   {
     "modelPrefix": "glm-5-2-260617",
@@ -2117,6 +1669,14 @@
     "outputPerMillionUSD": 4.15615,
     "cacheReadPerMillionUSD": 0.29687,
     "cacheWritePerMillionUSD": 1.18747,
+    "defaultContextWindow": 1000000
+  },
+  {
+    "modelPrefix": "glm-5-4-261123",
+    "inputPerMillionUSD": 1.19808,
+    "outputPerMillionUSD": 4.19328,
+    "cacheReadPerMillionUSD": 0.29952,
+    "cacheWritePerMillionUSD": 1.19808,
     "defaultContextWindow": 1000000
   },
   {
@@ -2134,6 +1694,14 @@
     "cacheReadPerMillionUSD": 0.19,
     "cacheWritePerMillionUSD": 0.95,
     "defaultContextWindow": 262144
+  },
+  {
+    "modelPrefix": "ling-3.1-flash",
+    "inputPerMillionUSD": 0.075031,
+    "outputPerMillionUSD": 0.225093,
+    "cacheReadPerMillionUSD": 0.015006,
+    "cacheWritePerMillionUSD": 0.075031,
+    "defaultContextWindow": 1048576
   },
   {
     "modelPrefix": "muse-ember-1.0",
@@ -2173,7 +1741,7 @@
     "outputPerMillionUSD": 16.5,
     "cacheReadPerMillionUSD": 0.275,
     "cacheWritePerMillionUSD": 2.75,
-    "defaultContextWindow": 1000000
+    "defaultContextWindow": 1050000
   },
   {
     "modelPrefix": "openai.gpt-5.5",
@@ -2181,7 +1749,7 @@
     "outputPerMillionUSD": 33.0,
     "cacheReadPerMillionUSD": 0.55,
     "cacheWritePerMillionUSD": 5.5,
-    "defaultContextWindow": 1000000
+    "defaultContextWindow": 1050000
   },
   {
     "modelPrefix": "qwen-doc-turbo",
@@ -2190,14 +1758,6 @@
     "cacheReadPerMillionUSD": 0.087,
     "cacheWritePerMillionUSD": 0.087,
     "defaultContextWindow": 131072
-  },
-  {
-    "modelPrefix": "qwen-math-plus",
-    "inputPerMillionUSD": 0.574,
-    "outputPerMillionUSD": 1.721,
-    "cacheReadPerMillionUSD": 0.574,
-    "cacheWritePerMillionUSD": 0.574,
-    "defaultContextWindow": 4096
   },
   {
     "modelPrefix": "step-3.5-flash",
@@ -2209,11 +1769,11 @@
   },
   {
     "modelPrefix": "step-3.7-flash",
-    "inputPerMillionUSD": 0.20175,
-    "outputPerMillionUSD": 1.21052,
-    "cacheReadPerMillionUSD": 0.04035,
-    "cacheWritePerMillionUSD": 0.20175,
-    "defaultContextWindow": 256000
+    "inputPerMillionUSD": 0.202247,
+    "outputPerMillionUSD": 1.213485,
+    "cacheReadPerMillionUSD": 0.040449,
+    "cacheWritePerMillionUSD": 0.202247,
+    "defaultContextWindow": 262144
   },
   {
     "modelPrefix": "step-5-preview",
@@ -2248,14 +1808,6 @@
     "defaultContextWindow": 163840
   },
   {
-    "modelPrefix": "devstral-2512",
-    "inputPerMillionUSD": 0.4,
-    "outputPerMillionUSD": 2.0,
-    "cacheReadPerMillionUSD": 0.4,
-    "cacheWritePerMillionUSD": 0.4,
-    "defaultContextWindow": 262144
-  },
-  {
     "modelPrefix": "gemini-4-neon",
     "inputPerMillionUSD": 3.0,
     "outputPerMillionUSD": 15.0,
@@ -2272,12 +1824,12 @@
     "defaultContextWindow": 1000000
   },
   {
-    "modelPrefix": "gpt-3.5-turbo",
-    "inputPerMillionUSD": 0.5,
-    "outputPerMillionUSD": 1.5,
-    "cacheReadPerMillionUSD": 0.0,
-    "cacheWritePerMillionUSD": 0.5,
-    "defaultContextWindow": 16385
+    "modelPrefix": "glm-5.3-prime",
+    "inputPerMillionUSD": 2.8,
+    "outputPerMillionUSD": 8.8,
+    "cacheReadPerMillionUSD": 0.56,
+    "cacheWritePerMillionUSD": 2.8,
+    "defaultContextWindow": 1000000
   },
   {
     "modelPrefix": "gpt-5.3-codex",
@@ -2305,20 +1857,17 @@
   },
   {
     "modelPrefix": "gpt-6.2-astra",
-    "over272k": {"input": 16, "output": 60, "cacheRead": 0.8, "cacheWrite": 20},
     "inputPerMillionUSD": 8.0,
     "outputPerMillionUSD": 40.0,
     "cacheReadPerMillionUSD": 0.4,
     "cacheWritePerMillionUSD": 10.0,
-    "defaultContextWindow": 1050000
-  },
-  {
-    "modelPrefix": "gpt-image-1.5",
-    "inputPerMillionUSD": 5.0,
-    "outputPerMillionUSD": 10.0,
-    "cacheReadPerMillionUSD": 1.25,
-    "cacheWritePerMillionUSD": 5.0,
-    "defaultContextWindow": 200000
+    "defaultContextWindow": 1050000,
+    "over272k": {
+      "input": 16.0,
+      "output": 60.0,
+      "cacheRead": 0.8,
+      "cacheWrite": 20.0
+    }
   },
   {
     "modelPrefix": "kimi-k3.1-pro",
@@ -2332,12 +1881,12 @@
     "modelPrefix": "mistral-embed",
     "inputPerMillionUSD": 0.1,
     "outputPerMillionUSD": 0.0,
-    "cacheReadPerMillionUSD": 0.1,
+    "cacheReadPerMillionUSD": 0.01,
     "cacheWritePerMillionUSD": 0.1,
     "defaultContextWindow": 8000
   },
   {
-    "modelPrefix": "qwen-mt-turbo",
+    "modelPrefix": "qwen-mt-flash",
     "inputPerMillionUSD": 0.16,
     "outputPerMillionUSD": 0.49,
     "cacheReadPerMillionUSD": 0.16,
@@ -2385,12 +1934,12 @@
     "defaultContextWindow": 1000000
   },
   {
-    "modelPrefix": "glm-4.7-maas",
-    "inputPerMillionUSD": 0.6,
-    "outputPerMillionUSD": 2.2,
-    "cacheReadPerMillionUSD": 0.06,
-    "cacheWritePerMillionUSD": 0.6,
-    "defaultContextWindow": 200000
+    "modelPrefix": "qwen4-35b-a3b",
+    "inputPerMillionUSD": 0.06,
+    "outputPerMillionUSD": 0.36,
+    "cacheReadPerMillionUSD": 0.003,
+    "cacheWritePerMillionUSD": 0.075,
+    "defaultContextWindow": 1000000
   },
   {
     "modelPrefix": "glm-5.2-maas",
@@ -2406,7 +1955,7 @@
     "outputPerMillionUSD": 3.28669,
     "cacheReadPerMillionUSD": 0.17927,
     "cacheWritePerMillionUSD": 0.0,
-    "defaultContextWindow": 200000
+    "defaultContextWindow": 202752
   },
   {
     "modelPrefix": "gpt-4.1-mini",
@@ -2414,14 +1963,6 @@
     "outputPerMillionUSD": 1.6,
     "cacheReadPerMillionUSD": 0.1,
     "cacheWritePerMillionUSD": 0.4,
-    "defaultContextWindow": 1047576
-  },
-  {
-    "modelPrefix": "gpt-4.1-nano",
-    "inputPerMillionUSD": 0.1,
-    "outputPerMillionUSD": 0.4,
-    "cacheReadPerMillionUSD": 0.025,
-    "cacheWritePerMillionUSD": 0.1,
     "defaultContextWindow": 1047576
   },
   {
@@ -2450,10 +1991,10 @@
   },
   {
     "modelPrefix": "minimax-m2.1",
-    "inputPerMillionUSD": 0.3,
-    "outputPerMillionUSD": 1.2,
-    "cacheReadPerMillionUSD": 0.03,
-    "cacheWritePerMillionUSD": 0.375,
+    "inputPerMillionUSD": 0.314607,
+    "outputPerMillionUSD": 1.258428,
+    "cacheReadPerMillionUSD": 0.031461,
+    "cacheWritePerMillionUSD": 0.314607,
     "defaultContextWindow": 204800
   },
   {
@@ -2466,11 +2007,19 @@
   },
   {
     "modelPrefix": "minimax-m2.7",
-    "inputPerMillionUSD": 0.3,
-    "outputPerMillionUSD": 1.2,
-    "cacheReadPerMillionUSD": 0.06,
-    "cacheWritePerMillionUSD": 0.375,
+    "inputPerMillionUSD": 0.31513,
+    "outputPerMillionUSD": 1.260521,
+    "cacheReadPerMillionUSD": 0.063026,
+    "cacheWritePerMillionUSD": 0.31513,
     "defaultContextWindow": 204800
+  },
+  {
+    "modelPrefix": "qwen-mt-lite",
+    "inputPerMillionUSD": 0.12,
+    "outputPerMillionUSD": 0.36,
+    "cacheReadPerMillionUSD": 0.12,
+    "cacheWritePerMillionUSD": 0.12,
+    "defaultContextWindow": 16384
   },
   {
     "modelPrefix": "qwen-mt-plus",
@@ -2481,19 +2030,11 @@
     "defaultContextWindow": 16384
   },
   {
-    "modelPrefix": "qwen-vl-plus",
-    "inputPerMillionUSD": 0.21,
-    "outputPerMillionUSD": 0.63,
-    "cacheReadPerMillionUSD": 0.21,
-    "cacheWritePerMillionUSD": 0.21,
-    "defaultContextWindow": 131072
-  },
-  {
     "modelPrefix": "qwen3.5-plus",
     "inputPerMillionUSD": 0.4,
     "outputPerMillionUSD": 2.4,
     "cacheReadPerMillionUSD": 0.4,
-    "cacheWritePerMillionUSD": 0.4,
+    "cacheWritePerMillionUSD": 0.5,
     "defaultContextWindow": 1000000
   },
   {
@@ -2550,15 +2091,7 @@
     "outputPerMillionUSD": 4.0,
     "cacheReadPerMillionUSD": 0.24,
     "cacheWritePerMillionUSD": 0.0,
-    "defaultContextWindow": 200000
-  },
-  {
-    "modelPrefix": "gpt-4-turbo",
-    "inputPerMillionUSD": 10.0,
-    "outputPerMillionUSD": 30.0,
-    "cacheReadPerMillionUSD": 10.0,
-    "cacheWritePerMillionUSD": 10.0,
-    "defaultContextWindow": 128000
+    "defaultContextWindow": 202752
   },
   {
     "modelPrefix": "gpt-4o-mini",
@@ -2594,10 +2127,10 @@
   },
   {
     "modelPrefix": "gpt-5.6-sol",
-    "inputPerMillionUSD": 4.0,
-    "outputPerMillionUSD": 20.0,
-    "cacheReadPerMillionUSD": 0.4,
-    "cacheWritePerMillionUSD": 5.0,
+    "inputPerMillionUSD": 5.0,
+    "outputPerMillionUSD": 30.0,
+    "cacheReadPerMillionUSD": 0.5,
+    "cacheWritePerMillionUSD": 6.25,
     "defaultContextWindow": 1050000
   },
   {
@@ -2625,28 +2158,12 @@
     "defaultContextWindow": 1050000
   },
   {
-    "modelPrefix": "pixtral-12b",
-    "inputPerMillionUSD": 0.15,
-    "outputPerMillionUSD": 0.15,
-    "cacheReadPerMillionUSD": 0.15,
-    "cacheWritePerMillionUSD": 0.15,
-    "defaultContextWindow": 128000
-  },
-  {
-    "modelPrefix": "qwen-vl-max",
-    "inputPerMillionUSD": 0.8,
-    "outputPerMillionUSD": 3.2,
-    "cacheReadPerMillionUSD": 0.8,
-    "cacheWritePerMillionUSD": 0.8,
-    "defaultContextWindow": 131072
-  },
-  {
     "modelPrefix": "qwen-vl-ocr",
     "inputPerMillionUSD": 0.07,
     "outputPerMillionUSD": 0.16,
     "cacheReadPerMillionUSD": 0.07,
     "cacheWritePerMillionUSD": 0.07,
-    "defaultContextWindow": 34096
+    "defaultContextWindow": 38192
   },
   {
     "modelPrefix": "qwen3.5-27b",
@@ -2681,7 +2198,7 @@
     "defaultContextWindow": 1000000
   },
   {
-    "modelPrefix": "zai-glm-5-2",
+    "modelPrefix": "zai-glm-5-3",
     "inputPerMillionUSD": 1.4,
     "outputPerMillionUSD": 4.4,
     "cacheReadPerMillionUSD": 0.14,
@@ -2689,7 +2206,7 @@
     "defaultContextWindow": 1048576
   },
   {
-    "modelPrefix": "zai-glm-5-3",
+    "modelPrefix": "zai-glm-5-4",
     "inputPerMillionUSD": 1.4,
     "outputPerMillionUSD": 4.4,
     "cacheReadPerMillionUSD": 0.14,
@@ -2703,14 +2220,6 @@
     "cacheReadPerMillionUSD": 0.6,
     "cacheWritePerMillionUSD": 0.6,
     "defaultContextWindow": 202752
-  },
-  {
-    "modelPrefix": "glm-5-maas",
-    "inputPerMillionUSD": 1.0,
-    "outputPerMillionUSD": 3.2,
-    "cacheReadPerMillionUSD": 0.1,
-    "cacheWritePerMillionUSD": 1.0,
-    "defaultContextWindow": 200000
   },
   {
     "modelPrefix": "gpt-5-mini",
@@ -2746,11 +2255,19 @@
   },
   {
     "modelPrefix": "minimax-m3",
-    "inputPerMillionUSD": 0.3,
-    "outputPerMillionUSD": 1.2,
-    "cacheReadPerMillionUSD": 0.06,
-    "cacheWritePerMillionUSD": 0.3,
-    "defaultContextWindow": 1000000
+    "inputPerMillionUSD": 0.314607,
+    "outputPerMillionUSD": 1.258428,
+    "cacheReadPerMillionUSD": 0.062921,
+    "cacheWritePerMillionUSD": 0.314607,
+    "defaultContextWindow": 1048576
+  },
+  {
+    "modelPrefix": "minimax-m4",
+    "inputPerMillionUSD": 0.748432,
+    "outputPerMillionUSD": 2.99373,
+    "cacheReadPerMillionUSD": 0.044906,
+    "cacheWritePerMillionUSD": 0.748432,
+    "defaultContextWindow": 1048576
   },
   {
     "modelPrefix": "qwen-flash",
@@ -2758,14 +2275,6 @@
     "outputPerMillionUSD": 0.4,
     "cacheReadPerMillionUSD": 0.01,
     "cacheWritePerMillionUSD": 0.0625,
-    "defaultContextWindow": 1000000
-  },
-  {
-    "modelPrefix": "qwen-turbo",
-    "inputPerMillionUSD": 0.05,
-    "outputPerMillionUSD": 0.2,
-    "cacheReadPerMillionUSD": 0.05,
-    "cacheWritePerMillionUSD": 0.05,
     "defaultContextWindow": 1000000
   },
   {
@@ -2817,28 +2326,12 @@
     "defaultContextWindow": 1000000
   },
   {
-    "modelPrefix": "qwen3-14b",
-    "inputPerMillionUSD": 0.35,
-    "outputPerMillionUSD": 1.4,
-    "cacheReadPerMillionUSD": 0.35,
-    "cacheWritePerMillionUSD": 0.35,
-    "defaultContextWindow": 131072
-  },
-  {
-    "modelPrefix": "qwen3-32b",
-    "inputPerMillionUSD": 0.7,
-    "outputPerMillionUSD": 2.8,
-    "cacheReadPerMillionUSD": 0.7,
-    "cacheWritePerMillionUSD": 0.7,
-    "defaultContextWindow": 131072
-  },
-  {
-    "modelPrefix": "qwen3-max",
-    "inputPerMillionUSD": 1.2,
-    "outputPerMillionUSD": 6.0,
-    "cacheReadPerMillionUSD": 1.2,
-    "cacheWritePerMillionUSD": 1.2,
-    "defaultContextWindow": 262144
+    "modelPrefix": "qwen4-max",
+    "inputPerMillionUSD": 1.413,
+    "outputPerMillionUSD": 4.24,
+    "cacheReadPerMillionUSD": 0.071,
+    "cacheWritePerMillionUSD": 1.767,
+    "defaultContextWindow": 1000000
   },
   {
     "modelPrefix": "sonar-pro",
@@ -2870,7 +2363,7 @@
     "outputPerMillionUSD": 0.44819,
     "cacheReadPerMillionUSD": 0.02988,
     "cacheWritePerMillionUSD": 0.0,
-    "defaultContextWindow": 128000
+    "defaultContextWindow": 131072
   },
   {
     "modelPrefix": "grok-4.3",
@@ -2908,25 +2401,9 @@
     "modelPrefix": "qwen-max",
     "inputPerMillionUSD": 1.6,
     "outputPerMillionUSD": 6.4,
-    "cacheReadPerMillionUSD": 1.6,
+    "cacheReadPerMillionUSD": 0.32,
     "cacheWritePerMillionUSD": 1.6,
     "defaultContextWindow": 32768
-  },
-  {
-    "modelPrefix": "qwen3-8b",
-    "inputPerMillionUSD": 0.18,
-    "outputPerMillionUSD": 0.7,
-    "cacheReadPerMillionUSD": 0.18,
-    "cacheWritePerMillionUSD": 0.18,
-    "defaultContextWindow": 131072
-  },
-  {
-    "modelPrefix": "qwq-plus",
-    "inputPerMillionUSD": 0.8,
-    "outputPerMillionUSD": 2.4,
-    "cacheReadPerMillionUSD": 0.8,
-    "cacheWritePerMillionUSD": 0.8,
-    "defaultContextWindow": 131072
   },
   {
     "modelPrefix": "glm-4.5",
@@ -2942,7 +2419,7 @@
     "outputPerMillionUSD": 2.2,
     "cacheReadPerMillionUSD": 0.11,
     "cacheWritePerMillionUSD": 0.0,
-    "defaultContextWindow": 204800
+    "defaultContextWindow": 202752
   },
   {
     "modelPrefix": "glm-4.7",
@@ -2950,7 +2427,7 @@
     "outputPerMillionUSD": 2.09153,
     "cacheReadPerMillionUSD": 0.08964,
     "cacheWritePerMillionUSD": 0.0,
-    "defaultContextWindow": 204800
+    "defaultContextWindow": 202752
   },
   {
     "modelPrefix": "glm-5.1",
@@ -2958,7 +2435,7 @@
     "outputPerMillionUSD": 3.58548,
     "cacheReadPerMillionUSD": 0.19421,
     "cacheWritePerMillionUSD": 0.0,
-    "defaultContextWindow": 200000
+    "defaultContextWindow": 202752
   },
   {
     "modelPrefix": "glm-5.2",
@@ -2970,6 +2447,14 @@
   },
   {
     "modelPrefix": "glm-5.3",
+    "inputPerMillionUSD": 1.19516,
+    "outputPerMillionUSD": 4.18306,
+    "cacheReadPerMillionUSD": 0.29879,
+    "cacheWritePerMillionUSD": 0.0,
+    "defaultContextWindow": 1000000
+  },
+  {
+    "modelPrefix": "glm-5.4",
     "inputPerMillionUSD": 1.19516,
     "outputPerMillionUSD": 4.18306,
     "cacheReadPerMillionUSD": 0.29879,
@@ -3018,10 +2503,10 @@
   },
   {
     "modelPrefix": "gpt-5.6",
-    "inputPerMillionUSD": 4.0,
-    "outputPerMillionUSD": 20.0,
-    "cacheReadPerMillionUSD": 0.4,
-    "cacheWritePerMillionUSD": 5.0,
+    "inputPerMillionUSD": 5.0,
+    "outputPerMillionUSD": 30.0,
+    "cacheReadPerMillionUSD": 0.5,
+    "cacheWritePerMillionUSD": 6.25,
     "defaultContextWindow": 1050000
   },
   {
@@ -3033,44 +2518,12 @@
     "defaultContextWindow": 1048576
   },
   {
-    "modelPrefix": "o3-mini",
-    "inputPerMillionUSD": 1.1,
-    "outputPerMillionUSD": 4.4,
-    "cacheReadPerMillionUSD": 0.55,
-    "cacheWritePerMillionUSD": 1.1,
-    "defaultContextWindow": 200000
-  },
-  {
-    "modelPrefix": "o4-mini",
-    "inputPerMillionUSD": 1.1,
-    "outputPerMillionUSD": 4.4,
-    "cacheReadPerMillionUSD": 0.275,
-    "cacheWritePerMillionUSD": 1.1,
-    "defaultContextWindow": 200000
-  },
-  {
-    "modelPrefix": "qvq-max",
-    "inputPerMillionUSD": 1.2,
-    "outputPerMillionUSD": 4.8,
-    "cacheReadPerMillionUSD": 1.2,
-    "cacheWritePerMillionUSD": 1.2,
-    "defaultContextWindow": 131072
-  },
-  {
     "modelPrefix": "gpt-4o",
     "inputPerMillionUSD": 2.5,
     "outputPerMillionUSD": 10.0,
     "cacheReadPerMillionUSD": 1.25,
     "cacheWritePerMillionUSD": 2.5,
     "defaultContextWindow": 128000
-  },
-  {
-    "modelPrefix": "o1-pro",
-    "inputPerMillionUSD": 150.0,
-    "outputPerMillionUSD": 600.0,
-    "cacheReadPerMillionUSD": 150.0,
-    "cacheWritePerMillionUSD": 150.0,
-    "defaultContextWindow": 200000
   },
   {
     "modelPrefix": "o3-pro",
@@ -3081,20 +2534,20 @@
     "defaultContextWindow": 200000
   },
   {
+    "modelPrefix": "step-5",
+    "inputPerMillionUSD": 1.047805,
+    "outputPerMillionUSD": 2.99373,
+    "cacheReadPerMillionUSD": 0.104781,
+    "cacheWritePerMillionUSD": 1.047805,
+    "defaultContextWindow": 1048576
+  },
+  {
     "modelPrefix": "glm-5",
     "inputPerMillionUSD": 0.59758,
     "outputPerMillionUSD": 2.68911,
     "cacheReadPerMillionUSD": 0.1494,
     "cacheWritePerMillionUSD": 0.0,
-    "defaultContextWindow": 204800
-  },
-  {
-    "modelPrefix": "gpt-4",
-    "inputPerMillionUSD": 30.0,
-    "outputPerMillionUSD": 60.0,
-    "cacheReadPerMillionUSD": 30.0,
-    "cacheWritePerMillionUSD": 30.0,
-    "defaultContextWindow": 8192
+    "defaultContextWindow": 202752
   },
   {
     "modelPrefix": "gpt-5",
@@ -3111,14 +2564,6 @@
     "cacheReadPerMillionUSD": 1.0,
     "cacheWritePerMillionUSD": 1.0,
     "defaultContextWindow": 128000
-  },
-  {
-    "modelPrefix": "o1",
-    "inputPerMillionUSD": 15.0,
-    "outputPerMillionUSD": 60.0,
-    "cacheReadPerMillionUSD": 7.5,
-    "cacheWritePerMillionUSD": 15.0,
-    "defaultContextWindow": 200000
   },
   {
     "modelPrefix": "o3",
